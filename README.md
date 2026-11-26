@@ -2,7 +2,7 @@
 ## 👋 Olá! Eu sou o Felipe Muniz 👋
 
 💻 Estudante de Ciência da Computação
-🧩 Estagiário de Suporte Técnico na PSA Tech
+🧩 Técnico de Suporte na PSA Tech
 ☕ Estudando **Java** e **Dados** , explorando o mundo do **Back-End**
 🚀 Apaixonado por tecnologia e inovação
 
